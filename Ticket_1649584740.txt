@@ -1,0 +1,11 @@
+<======================== TICKET =====================>
+   PNR Number         :    1649584740
+   Passenger ID       :    3
+   Train Number       :    12345
+   Travel Date        :    2025-09-24
+   Class Type         :    AC
+   Concession Type    :    None
+   Fare               :    Rs800.0
+   Seat Number        :    A2
+   Booking Status     :    Confirmed
+<=====================================================>

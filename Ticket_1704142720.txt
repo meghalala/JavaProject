@@ -1,0 +1,11 @@
+<======================== TICKET =====================>
+   PNR Number         :    1704142720
+   Passenger ID       :    6
+   Train Number       :    78910
+   Travel Date        :    2025-10-01
+   Class Type         :    General
+   Concession Type    :    differently abled
+   Fare               :    Rs80.0
+   Seat Number        :    g1
+   Booking Status     :    Confirmed
+<=====================================================>

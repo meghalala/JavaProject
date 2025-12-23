@@ -1,0 +1,11 @@
+<======================== TICKET =====================>
+   PNR Number         :    2269042365
+   Passenger ID       :    6
+   Train Number       :    56234
+   Travel Date        :    2025-09-30
+   Class Type         :    Sleeper
+   Concession Type    :    army
+   Fare               :    Rs200.0
+   Seat Number        :    s2
+   Booking Status     :    Confirmed
+<=====================================================>

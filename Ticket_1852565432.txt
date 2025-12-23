@@ -1,0 +1,11 @@
+<======================== TICKET =====================>
+   PNR Number         :    1852565432
+   Passenger ID       :    6
+   Train Number       :    56234
+   Travel Date        :    2025-09-30
+   Class Type         :    AC
+   Concession Type    :    senior citizen
+   Fare               :    Rs400.0
+   Seat Number        :    a1
+   Booking Status     :    Confirmed
+<=====================================================>

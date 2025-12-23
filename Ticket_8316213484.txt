@@ -1,0 +1,11 @@
+<======================== TICKET =====================>
+   PNR Number         :    8316213484
+   Passenger ID       :    3
+   Train Number       :    98260
+   Travel Date        :    2025-09-26
+   Class Type         :    AC
+   Concession Type    :    None
+   Fare               :    Rs500.0
+   Seat Number        :    a1
+   Booking Status     :    Confirmed
+<=====================================================>

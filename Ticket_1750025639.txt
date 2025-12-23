@@ -1,0 +1,15 @@
+<======================== TICKET =====================>
+   PNR Number         :    1750025639
+   Passenger ID       :    3
+   Passenger Name     :    
+   Train Number       :    98260
+   Train Name         :    
+   Source/Destination :     -> 
+   Travel Date        :    2025-09-26
+   Class Type         :    Sleeper
+   Concession Type    :    None
+   Fare               :    Rs250.0
+   Seat Number        :    s2
+   Booking Status     :    Confirmed
+   Payment Method     :    Wallet
+<=====================================================>

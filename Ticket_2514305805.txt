@@ -1,0 +1,11 @@
+<======================== TICKET =====================>
+   PNR Number         :    2514305805
+   Passenger ID       :    3
+   Train Number       :    67890
+   Travel Date        :    2025-09-23
+   Class Type         :    Sleeper
+   Concession Type    :    None
+   Fare               :    Rs500.0
+   Seat Number        :    s1
+   Booking Status     :    Confirmed
+<=====================================================>

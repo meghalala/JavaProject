@@ -1,0 +1,15 @@
+<======================== TICKET =====================>
+   PNR Number         :    5179066017
+   Passenger ID       :    3
+   Passenger Name     :    
+   Train Number       :    98260
+   Train Name         :    
+   Source/Destination :     -> 
+   Travel Date        :    2025-09-26
+   Class Type         :    AC
+   Concession Type    :    None
+   Fare               :    Rs500.0
+   Seat Number        :    a2
+   Booking Status     :    Confirmed
+   Payment Method     :    Wallet
+<=====================================================>

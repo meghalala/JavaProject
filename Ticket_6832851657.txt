@@ -1,0 +1,11 @@
+<======================== TICKET =====================>
+   PNR Number         :    6832851657
+   Passenger ID       :    6
+   Train Number       :    56234
+   Travel Date        :    2025-09-30
+   Class Type         :    AC
+   Concession Type    :    null
+   Fare               :    Rs600.0
+   Seat Number        :    a4
+   Booking Status     :    Confirmed
+<=====================================================>
